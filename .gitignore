@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+.expo/
+ios/
+android/
+*.tsbuildinfo
+.next/
+.vercel/
+.DS_Store
+plancompleto.md

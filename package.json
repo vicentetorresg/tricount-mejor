@@ -1,0 +1,21 @@
+{
+  "name": "tricount-mejor",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "jest",
+    "test:core": "jest --projects packages/financial-core packages/debt-simplification",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint 'packages/*/src/**/*.ts'"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.0",
+    "typescript": "^5.5.0",
+    "eslint": "^9.0.0"
+  }
+}
